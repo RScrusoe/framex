@@ -1,0 +1,16 @@
+# Third-party licences
+
+framex is compiled from the Rust crates listed below. Their licence texts follow.
+Kokoro voice models (Apache-2.0), misaki pronunciation data (MIT) and ONNX Runtime (MIT)
+are not part of the binary; framex downloads them on first narration.
+
+{{#each licenses}}
+## {{{name}}}
+
+Used by: {{#each used_by}}{{crate.name}} {{crate.version}}{{#unless @last}}, {{/unless}}{{/each}}
+
+```
+{{{text}}}
+```
+
+{{/each}}

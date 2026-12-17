@@ -1,0 +1,15 @@
+// Narrated short: built-in voice, captions from the voice's own word timings.
+{
+  "video": { "preset": "portrait" },
+  "narration": {
+    "text": "Octopuses have three hearts. Two pump blood to the gills, and one pumps it to the rest of the body.",
+    "preset": "calm_male"
+  },
+  "background": { "type": "gradient", "from_color": "#0f2027", "to_color": "#2c5364" },
+  "tracks": [
+    { "type": "text", "text": "Ocean facts", "position": "top" },
+    { "type": "waveform", "position": "center" },
+    { "type": "captions", "from_narration": true, "position": "bottom" },
+    { "type": "progress" }
+  ]
+}

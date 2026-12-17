@@ -1,0 +1,39 @@
+[package]
+name = "framex"
+version = "0.1.0"
+edition = "2024"
+description = "Video as data: render a JSON timeline (built-in AI voice, captions, waveform, cards) to MP4. Built for AI agents."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/RScrusoe/framex"
+homepage = "https://github.com/RScrusoe/framex"
+readme = "README.md"
+keywords = ["video", "tts", "captions", "ai-agents", "podcast"]
+categories = ["command-line-utilities", "multimedia::video"]
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+cosmic-text = "0.19.0"
+hound = "3.5"
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "webp"] }
+json_comments = "0.2"
+misaki-rs = { version = "0.12.0", default-features = false, features = ["gb", "silver"] }
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-23"] }
+rayon = "1.12.0"
+regex = "1"
+rustfft = "6.4.1"
+schemars = "1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+serde_path_to_error = "0.1.20"
+tiny-skia = "0.12.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+# Vendored with a small patch that loads its ~19 MB of dictionaries from the model cache at
+# runtime instead of embedding them (see vendor/misaki-rs/src/data.rs).
+[patch.crates-io]
+misaki-rs = { path = "vendor/misaki-rs" }
