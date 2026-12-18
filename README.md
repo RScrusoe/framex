@@ -4,14 +4,17 @@
 >
 > `Read https://raw.githubusercontent.com/RScrusoe/framex/main/AGENT_GUIDE.md, install framex, then make me a 30-second narrated YouTube Short about octopuses.`
 
-**Video as data.** framex is a small, fast CLI that turns a JSON timeline into an MP4: a
-built-in AI voice (or your recording), karaoke captions, audio-reactive waveform, chapter
-cards, text, images, background music with ducking, and a progress bar. One timeline renders
-at 16:9, 9:16 and 1:1.
+**The engine for faceless YouTube and Instagram channels.** Script → AI voice → captions →
+MP4, in seconds, on your own machine. No subscriptions, no watermark, free for commercial use.
 
-It is built for AI agents. The JSON is tiny for simple videos, every parameter is exposed for
-full control, keys say what they mean (`start_seconds`, `font_size_percent`), and errors name
-the exact key and how to fix it. Good for podcast clips, shorts and reels, and explainers.
+You describe a video in a few lines of JSON (or let your AI write them) and framex renders
+it: a built-in AI voice (or your recording), karaoke captions, audio-reactive waveform,
+chapter cards, text, images, background music with ducking, and a progress bar. One
+timeline renders at 16:9, 9:16 and 1:1.
+
+AI-first: the JSON is tiny for simple videos, every parameter is exposed for full control,
+keys say what they mean (`start_seconds`, `font_size_percent`), and errors name the exact
+key and how to fix it. Good for Shorts and Reels, podcast clips and explainers.
 
 - **Agents start here:** [AGENT_GUIDE.md](AGENT_GUIDE.md) (install, workflow, recipes, voices).
 - **Every key:** [SCHEMA.md](SCHEMA.md), also printed by `framex guide`; `framex schema` prints the JSON Schema.

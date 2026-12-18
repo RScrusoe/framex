@@ -2,7 +2,7 @@
 name = "framex"
 version = "0.1.0"
 edition = "2024"
-description = "Video as data: render a JSON timeline (built-in AI voice, captions, waveform, cards) to MP4. Built for AI agents."
+description = "The engine for faceless YouTube and Instagram channels. Script → AI voice → captions → MP4, in seconds, on your own machine. No subscriptions, no watermark, free for commercial use. AI-first."
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/RScrusoe/framex"
 homepage = "https://github.com/RScrusoe/framex"
